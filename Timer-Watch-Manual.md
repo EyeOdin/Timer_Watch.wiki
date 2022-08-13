@@ -1,6 +1,9 @@
 ## Introduction
 
 Timer Watch is a time management tool that has two modes. Clock and Stopwatch.
+To change mode:
+- LMB on the numbers for mode toggle.
+- RMB to access the context menu and select the mode.
 
 ## Clock
 ![Picture](https://raw.githubusercontent.com/EyeOdin/timer_watch/master/timer_watch/PREVIEWS/clock.png)
