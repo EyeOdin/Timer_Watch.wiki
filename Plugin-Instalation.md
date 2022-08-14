@@ -5,6 +5,8 @@ One of them uses a native Krita plugin "Python Plugin Importer" that handles eve
 
 When the plugin method does not work I suggest using the manual method but it involves some risk as your handling your files directly and mistakes can be made. The manual method is especially useful when files are not being correctly written or overwritten making installation seem impossible to process.
 
+After importing the plugin into your resource folder using one of the two above methods an activation is required.
+
 
 ## Python Plugin Importer
 
@@ -27,14 +29,12 @@ Since we are installing python plugin open the `pykrita` folder and unpack the z
 Plugin zip contents include a file `plugin_name.desktop` and a folder `plugin_name`.
 
 ## Activating a Plugin
-After importing the plugin into your resource folder using one of the two above methods an activation is required.
-
-`Settings > Python Plugin Manager > check "plugin_name" > restart Krita.`
+Activation : `Settings > Python Plugin Manager > check "plugin_name" > restart Krita.`
 
 Depending on the type of plugin installed do one of the following.
 
-Extension Plugins:
+Extension Plugin:
 `Tools > Scripts > "plugin_name"`
 
-Docker Plugins:
+Docker Plugin:
 `Settings > Dockers > check "plugin_name"`
