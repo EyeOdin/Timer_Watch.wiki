@@ -17,10 +17,14 @@ Stopwatch displays a method of measuring time considering a time goal. The Stopw
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/timer_watch/master/timer_watch/PREVIEWS/stopwatch.png)
 
-## User Interface
+## UI Layout
 - LCD Numbers : Number display of the time considering the mode. Interact to change mode.
 - Start/Stop : "Start" will activate the counter and "Stop" will pause counter progress.
 - Reset : Stops and Resets the Stopwatch counter.
 - Alarm : Toggle activate a "warning message" and a "sound" when reaching the time goal.
 - Time : Select the time goal to be reached.
 - Progress Bar : Percentile progress towards time goal. Progress bar is present on both modes.
+
+## UI Dialog (Settings)
+- Alarm Message : Customize your alarm message. By default the message "Time is Over" will be used.
+- Alarm Sound : Toggle the on or off the alarm sound.
