@@ -13,6 +13,12 @@ Clock mode displays the current system hour, this is dependent on the hosting co
 
 ## Stopwatch
 Stopwatch displays a method of measuring time considering a time goal.
+**Progress Bar:** Progress status expressed in a percentage of the amount of time limit set, if 00:00:00 is set it will become grey.
+Start/Stop : Start will start the Stopwatch counter. Stop will pause the Stopwatch counter progress, useful for breaks.
+Reset : Stops and Resets the Stopwatch counter.
+Alarm : Activate a warnning message and sound upon reaching the time goal.
+Limit : Setup the progress bar time range limit.
+Settings : Display copyright.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/timer_watch/master/timer_watch/PREVIEWS/stopwatch.png)
 
