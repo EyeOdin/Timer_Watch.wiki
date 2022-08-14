@@ -1,4 +1,4 @@
-## Timer Watch Manual
+## Introduction
 
 Timer Watch is a time management tool that has two modes "Clock" and "Stopwatch" to view time.
 
