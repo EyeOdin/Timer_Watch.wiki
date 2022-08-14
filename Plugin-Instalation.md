@@ -8,7 +8,7 @@ When the plugin method does not work I suggest using the manual method but it in
 
 ## Python Plugin Importer
 
-Activating the "Python Plugin Importer" plugin : `Settings > Python Plugin Manager > check "Python Plugin Importer" > restart Krita.`
+Activating the "Python Plugin Importer" plugin (if disabled) : `Settings > Python Plugin Manager > check "Python Plugin Importer" > restart Krita.`
 
 This will open up two methods of installation and which one you use is optional.
 
@@ -17,13 +17,24 @@ This will open up two methods of installation and which one you use is optional.
 2. `Import Python Plugin from Web > paste "zip/github hyperlink" > restart Krita`
 
 
-## Manual Method
+## Manual Import
 The manual method requires you to have the plugin zip file on disk.
 
-Open the resource folder : `Settings > Manage Resources > Open Resource Folder`
+Open the resource folder : `Settings > Manage Resources > Open Resource Folder > Close Krita`
 
-Since we are installing Python plugins open the `pykrita` folder and unpack the zip files inside with no sub-folders.
+Since we are installing python plugin open the `pykrita` folder and unpack the zip files inside with no sub-folders.
 
-## Plugin ZIP Contents
-1. file `plugin_name.desktop`
-2. folder `plugin_name`
+Plugin zip contents include a file `plugin_name.desktop` and a folder `plugin_name`.
+
+## Activating a Plugin
+After importing the plugin into your resource folder using one of the two above methods an activation is required.
+
+`Settings > Python Plugin Manager > check "plugin_name" > restart Krita.`
+
+Depending on the type of plugin installed do one of the following.
+
+Extension Plugins:
+`Tools > Scripts > "plugin_name"`
+
+Docker Plugins:
+`Settings > Dockers > check "plugin_name"`
