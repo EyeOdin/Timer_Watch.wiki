@@ -24,17 +24,15 @@ The manual method requires you to have the plugin zip file on disk.
 
 Open the resource folder : `Settings > Manage Resources > Open Resource Folder > Close Krita`
 
-Since we are installing python plugin open the `pykrita` folder and unpack the zip files inside with no sub-folders.
+Since we are installing a python plugin open the `pykrita` folder and unpack the zip files inside with no sub-folders.
 
 Plugin zip contents include a file `plugin_name.desktop` and a folder `plugin_name`.
 
-## Activating a Plugin
+## Activating Plugins
 Activation : `Settings > Python Plugin Manager > check "plugin_name" > restart Krita.`
 
 Depending on the type of plugin installed do one of the following next.
 
-Extension Plugin:
-`Tools > Scripts > "plugin_name"`
+Extension Plugin : `Tools > Scripts > "plugin_name"`
 
-Docker Plugin:
-`Settings > Dockers > check "plugin_name"`
+Docker Plugin : `Settings > Dockers > check "plugin_name"`
