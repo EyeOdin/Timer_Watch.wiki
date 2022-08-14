@@ -27,4 +27,4 @@ Stopwatch displays a method of measuring time considering a time goal. The Stopw
 
 ## Settings
 - Alarm Message : Customize your alarm message. By default the message "Time is Over" will be used.
-- Alarm Sound : Toggle the on or off the alarm sound.
+- Alarm Sound : Toggle the alarm sound on or off.
