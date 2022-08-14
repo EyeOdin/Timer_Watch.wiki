@@ -5,7 +5,7 @@ Timer Watch is a time management tool that has two modes "Clock" and "Stopwatch"
 To change mode click on the LCD numbers with:
 - LMB : quickly toggle mode.
 - RMB : access the context menu and select the mode.
-- Wheel : quickly shift mode. Rotate up for clock and rotate down for stopwatch.
+- Wheel : quickly shift mode. Rotate up for "clock" and rotate down for the "stopwatch".
 
 ## Clock
 Clock mode displays the current system hour, this is dependent on the hosting computer.
