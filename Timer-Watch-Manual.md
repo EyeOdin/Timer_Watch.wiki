@@ -1,4 +1,4 @@
-### Introduction
+# Introduction
 
 Timer Watch is a time management tool that has two modes. Clock and Stopwatch.
 
@@ -11,7 +11,7 @@ Clock mode displays the current system hour, this is dependent on the hosting co
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/timer_watch/master/timer_watch/PREVIEWS/clock.png)
 
-# Stopwatch
+## Stopwatch
 Stopwatch displays a method of measuring time.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/timer_watch/master/timer_watch/PREVIEWS/stopwatch.png)
