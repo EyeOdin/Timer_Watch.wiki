@@ -31,7 +31,7 @@ Plugin zip contents include a file `plugin_name.desktop` and a folder `plugin_na
 ## Activating a Plugin
 Activation : `Settings > Python Plugin Manager > check "plugin_name" > restart Krita.`
 
-Depending on the type of plugin installed do one of the following.
+Depending on the type of plugin installed do one of the following next.
 
 Extension Plugin:
 `Tools > Scripts > "plugin_name"`
