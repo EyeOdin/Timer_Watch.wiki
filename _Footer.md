@@ -1,1 +1,1 @@
-Time Watcher - Krita Plugin
+Timer Watch - Krita Plugin
