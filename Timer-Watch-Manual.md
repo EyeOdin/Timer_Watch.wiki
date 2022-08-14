@@ -1,6 +1,6 @@
 ## Introduction
 
-Timer Watch is a time management tool that has two modes: Clock and Stopwatch to view time.
+Timer Watch is a time management tool that has two modes "Clock" and "Stopwatch" to view time.
 
 To change mode click on the LCD numbers with:
 - LMB to quickly toggle mode.
