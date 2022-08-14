@@ -7,12 +7,12 @@ To change mode click on the LCD numbers with:
 - RMB to access the context menu and select the mode.
 
 ## Clock
-Clock mode displays the current system hour, this is dependent on the hosting computer. Below the number display is the stopwatch progress bar.
+Clock mode displays the current system hour, this is dependent on the hosting computer.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/timer_watch/master/timer_watch/PREVIEWS/clock.png)
 
 ## Stopwatch
-Stopwatch displays a method of measuring time considering a time goal.
+Stopwatch displays a method of measuring time considering a time goal. The Stopwatch will measure the relative time to reach a time goal but will continue counting even if it is surpassed.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/timer_watch/master/timer_watch/PREVIEWS/stopwatch.png)
 
