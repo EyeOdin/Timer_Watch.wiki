@@ -4,12 +4,6 @@ Timer Watch is a time management tool that has two modes "Clock" and "Stopwatch"
 
 <br/>
 
-# Modes
-To change mode click on the LCD numbers with:
-* **LMB** : quickly toggle mode.
-* **RMB** : access the context menu and select the mode.
-* **Wheel** : quickly shift mode. Rotate up for "clock" and rotate down for the "stopwatch".
-
 ## Clock
 Clock mode displays the current system hour, this is dependent on the hosting computer.
 
@@ -23,7 +17,8 @@ Stopwatch displays a method of measuring time considering a time goal. The Stopw
 <br/>
 
 # User Interface
-* **LCD Numbers** : Number display of the time considering the mode. Interact to change mode.
+* **LCD Numbers** : Number display of the time considering the mode. Rotate wheel up for "clock" and rotate down for the "stopwatch".
+* **Mode** : Click to access modes menu or rotate wheel to cycle through the options.
 * **Start/Stop** : "Start" will activate the counter and "Stop" will pause counter progress.
 * **Reset** : Stops and Resets the Stopwatch counter.
 * **Alarm** : Toggle activate a "warning message" and a "sound" when reaching the time goal.
