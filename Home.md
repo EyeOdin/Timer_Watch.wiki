@@ -17,18 +17,18 @@ Stopwatch displays a method of measuring time considering a time goal. The Stopw
 <br/>
 
 # User Interface
-* **LCD Numbers** : Number display of the time considering the mode. Rotate wheel up for "clock" and rotate down for the "stopwatch".
-* **Mode** : Click to access modes menu or rotate wheel to cycle through the options.
-* **Start/Stop** : "Start" will activate the counter and "Stop" will pause counter progress.
-* **Reset** : Stops and Resets the Stopwatch counter.
-* **Alarm** : Toggle activate a "warning message" and a "sound" when reaching the time goal.
-* **Time** : Select the time goal to be reached.
-* **Progress Bar** : Percentile progress towards time goal. Progress bar is present on both modes.
+* **LCD Numbers** : Number display of the time. Rotate mouse wheel up for "Clock" and down for "Stopwatch"
+* **Mode** : Click to access modes menu or rotate wheel to cycle through the options
+* **Start/Stop** : Stopwatch "Start" will activate the counter and "Stop" will pause it
+* **Reset** : Stopwatch "Stop" and reset the counter
+* **Alarm** : Activate to show a "Message" and play a "Sound" once goal is met
+* **Time** : Select the time goal amount to be reached
+* **Progress Bar** : Progress toward the time goal ( Clock and Stopwatch )
 
 <br/>
 
 # Settings
-* **Alarm Message** : Customize your alarm message. By default the message "Time is Over" will be used.
-* **Alarm Sound** : Toggle the alarm sound on or off.
+* **Alarm Message** : Customize your alarm message
+* **Alarm Sound** : Toggle the alarm sound
 
 <br/>
