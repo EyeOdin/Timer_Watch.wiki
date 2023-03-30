@@ -30,6 +30,10 @@ Stopwatch displays a method of measuring time considering a time goal. The Stopw
 <br/>
 
 # Settings
+Various options that affect Timer Watch
+
+![Picture](https://github.com/EyeOdin/timer_watch/blob/master/timer_watch/PREVIEWS/settings.png?raw=true)
+
 * **Alarm Message** : Customize your alarm message
 * **Alarm Sound** : Toggle the alarm sound
 
