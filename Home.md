@@ -23,7 +23,7 @@ Stopwatch displays a method of measuring time considering a time goal. The Stopw
 * **Mode** : Click to access modes menu or rotate wheel to cycle through the options
 * **Start/Stop** : Stopwatch "Start" will activate the counter and "Stop" will pause it
 * **Reset** : Stopwatch "Stop" and reset the counter
-* **Alarm** : Activate to show a "Message" and play a "Sound" once goal is met
+* **Alarm** : Activate to show a "Message" once goal is met
 * **Time** : Select the time goal amount to be reached
 * **Progress Bar** : Progress toward the time goal ( Clock and Stopwatch )
 
@@ -35,6 +35,5 @@ Various options that affect Timer Watch
 ![Picture](https://github.com/EyeOdin/timer_watch/blob/master/timer_watch/PREVIEWS/settings.png?raw=true)
 
 * **Alarm Message** : Customize your alarm message
-* **Alarm Sound** : Toggle the alarm sound
 
 <br/>
