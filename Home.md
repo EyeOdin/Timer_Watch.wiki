@@ -47,7 +47,7 @@ It is possible to pause the time count to take breaks as much as setting up an a
 
 Various options that affect Timer Watch
 
-![Picture](https://github.com/EyeOdin/timer_watch/blob/master/timer_watch/PREVIEWS/tw_settings.png)
+![Picture](https://raw.githubusercontent.com/EyeOdin/timer_watch/master/timer_watch/PREVIEWS/tw_settings.png)
 
 * **Alarm Message** : Customize your alarm message
 * **Manual** : Link to the manual
