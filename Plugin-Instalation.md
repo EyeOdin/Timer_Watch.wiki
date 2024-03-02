@@ -1,5 +1,5 @@
 ## Introduction
-Instaling Krita plugins can be done using two methods.
+Installing Krita plugins can be done using two methods.
 
 One of them uses a native Krita plugin "Python Plugin Importer" that handles everything but requires some restarts to have everything put into place and is the recommend method to be used however it does not work all the time.
 
