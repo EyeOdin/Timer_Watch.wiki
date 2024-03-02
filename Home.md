@@ -49,7 +49,7 @@ Various options that affect Timer Watch
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/timer_watch/master/timer_watch/PREVIEWS/tw_settings.png)
 
-* **Alarm Message** : Customize your alarm message
+* **Alarm** : Customize your alarm message
 * **Manual** : Link to the manual
 * **License** : link to the license
 
