@@ -1,39 +1,56 @@
 # Introduction
-
-Timer Watch is a time management tool that has two modes "Clock" and "Stopwatch" to view time.
-
-<br/>
-
-# Mode : Clock
-Clock mode displays the current system hour, this is dependent on the hosting computer.
-
-![Picture](https://raw.githubusercontent.com/EyeOdin/timer_watch/master/timer_watch/PREVIEWS/clock.png)
+Timer Watch is a simple time management tool to help keep track of time while drawing.
 
 <br/>
 
-# Mode : Stopwatch
-Stopwatch displays a method of measuring time considering a time goal. The Stopwatch will measure the relative time to reach a time goal but will continue counting even if it is surpassed. You can pause it to take breaks or set an alarm for when the goal is met.
+# Display Mode
 
-![Picture](https://raw.githubusercontent.com/EyeOdin/timer_watch/master/timer_watch/PREVIEWS/stopwatch.png)
+It comes with two distinct modes considering how time should be measured and displayed for a session.
+
+## Clock
+
+Clock mode displays the current time on the operating system.
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/timer_watch/master/timer_watch/PREVIEWS/tw_clock.png)
+
+## Stopwatch
+
+Stopwatch mode displays elapsed time during a session.
+A session goal is expressed by the amount of time expected to be spent working.
+The progress bar will display the time spent compared to the time goal and it can be seen in both modes.
+The time spent will still be measured after the goal is meet.
+It is possible to pause the time count to take breaks as much as setting up an alarm for time goal.
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/timer_watch/master/timer_watch/PREVIEWS/tw_stopwatch.png)
 
 <br/>
 
-# User Interface
-* **LCD Numbers** : Number display of the time. Rotate mouse wheel up for "Clock" and down for "Stopwatch"
-* **Mode** : Click to access modes menu or rotate wheel to cycle through the options
-* **Start/Stop** : Stopwatch "Start" will activate the counter and "Stop" will pause it
-* **Reset** : Stopwatch "Stop" and reset the counter
-* **Alarm** : Activate to show a "Message" once goal is met
-* **Time** : Select the time goal amount to be reached
-* **Progress Bar** : Progress toward the time goal ( Clock and Stopwatch )
+# Interface
+
+![Picture](https://raw.githubusercontent.com/EyeOdin/timer_watch/master/timer_watch/PREVIEWS/tw_interface.png)
+
+* **LCD Numbers** : Display of the time
+    * **Mouse Wheel** : Swap between display modes. Up for "Clock" and down for "Stopwatch"
+* **Progress** : Display progress towards the time goal ( Clock and Stopwatch )
+* **Mode** : Swap between display modes.
+    * **Mouse Click** : Open mode menu
+    * **Mouse Wheel** : Up for "Clock" and down for "Stopwatch"
+* **Start/Pause** : "Start" will activate the counter and "Pause" will pause it ( Stopwatch )
+* **Reset** : Stops the counter and resets ( Stopwatch )
+* **Alarm** : Displays an "alarm message" once goal is met ( Stopwatch )
+* **Time** : Time goal for a session
+* **Settings** : Opens the settings dialog
 
 <br/>
 
 # Settings
+
 Various options that affect Timer Watch
 
-![Picture](https://github.com/EyeOdin/timer_watch/blob/master/timer_watch/PREVIEWS/settings.png?raw=true)
+![Picture](https://github.com/EyeOdin/timer_watch/blob/master/timer_watch/PREVIEWS/tw_settings.png)
 
 * **Alarm Message** : Customize your alarm message
+* **Manual** : Link to the manual
+* **License** : link to the license
 
 <br/>
