@@ -30,15 +30,15 @@ It is possible to pause the time count to take breaks as much as setting up an a
 ![Picture](https://raw.githubusercontent.com/EyeOdin/timer_watch/master/timer_watch/PREVIEWS/tw_interface.png)
 
 * **LCD Numbers** : Display of the time
-    * **Mouse Wheel** : Swap between display modes. Up for "Clock" and down for "Stopwatch"
-* **Progress** : Display progress towards the time goal ( Clock and Stopwatch )
+    * **Mouse Wheel** : Swap between display modes. Up for **Clock** and down for **Stopwatch**
+* **Progress** (C/S) : Display progress towards the time goal
 * **Mode** : Swap between display modes.
     * **Mouse Click** : Open mode menu
-    * **Mouse Wheel** : Up for "Clock" and down for "Stopwatch"
-* **Start/Pause** : "Start" will activate the counter and "Pause" will pause it ( Stopwatch )
-* **Reset** : Stops the counter and resets ( Stopwatch )
-* **Alarm** : Displays an "alarm message" once goal is met ( Stopwatch )
-* **Time** : Time goal for a session
+    * **Mouse Wheel** : Up for **Clock** and down for **Stopwatch**
+* **Start/Pause** (S) : **Start** will activate the counter and **Pause** will pause it
+* **Reset** (S) : Stops the counter and resets
+* **Alarm** (S) : Displays an **Alarm** message once goal is met
+* **Time** (S) : Time goal for a session
 * **Settings** : Opens the settings dialog
 
 <br/>
