@@ -52,5 +52,3 @@ Various options that affect Timer Watch
 * **Alarm** : Customize your alarm message
 * **Manual** : Link to the manual
 * **License** : link to the license
-
-<br/>
