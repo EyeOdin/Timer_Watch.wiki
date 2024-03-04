@@ -1,25 +1,25 @@
 # Introduction
 
-Timer Watch is a simple time management tool to help keep track of time while drawing.
+Timer Watch is a time management tool to help keep track of time during a drawing session.
 
 <br/>
 
 # Display Mode
 
-It comes with two distinct modes considering how time should be measured and displayed for a session.
+It comes with two distinct ways to display time.
 
 ## Clock
 
-Clock mode displays the current time on the operating system.
+Clock mode displays the current time of the operating system.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/timer_watch/master/timer_watch/PREVIEWS/tw_clock.png)
 
 ## Stopwatch
 
-Stopwatch mode displays elapsed time during a session.
+Stopwatch mode displays elapsed time for a session.
 A session goal is expressed by the amount of time expected to be spent working.
-The progress bar will display the time spent compared to the time goal and it can be seen in both modes.
-The time spent will still be measured after the goal is meet.
+The progress bar will display the time spent compared to the time goal set and it can be seen in both modes.
+The stopwatch will keep passing time even after the time is meet.
 It is possible to pause the time count to take breaks as much as setting up an alarm for time goal.
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/timer_watch/master/timer_watch/PREVIEWS/tw_stopwatch.png)
