@@ -1,4 +1,5 @@
 # Introduction
+
 Timer Watch is a simple time management tool to help keep track of time while drawing.
 
 <br/>
@@ -51,4 +52,4 @@ Various options that affect Timer Watch
 
 * **Alarm** : Customize your alarm message
 * **Manual** : Link to the manual
-* **License** : link to the license
+* **License** : Link to the license
